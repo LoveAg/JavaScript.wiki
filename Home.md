@@ -1,5 +1,6 @@
-** Goal : HomePage 작성!!
+# Goal : HomePage 작성!!
 
+## study 
 - 2017/08/23 
       + Kick Off
           | inflearn.com 자바스크립트 언어 기본 - javascript 동영상 강좌 수강 후 매주 스터디 진행
